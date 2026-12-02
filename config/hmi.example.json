@@ -1,0 +1,25 @@
+{
+  "model": "RT-D10R",
+  "os_build": null,
+  "management": {
+    "dpc": null,
+    "enrolment_verified": false,
+    "package": "com.example.hmi",
+    "lock_task_allowed": false,
+    "boot_recovery_verified": false
+  },
+  "ble": {
+    "service_uuid": null,
+    "characteristic_uuid": null,
+    "payload_spec": null,
+    "permissions_verified": false,
+    "reconnect_verified": false
+  },
+  "serial": {
+    "interface": null,
+    "pinout_verified": false,
+    "driver_verified": false,
+    "protocol": null
+  },
+  "sample_accepted": false
+}

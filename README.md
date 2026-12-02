@@ -1,0 +1,46 @@
+# Android HMI: kiosk, BLE and serial acceptance
+
+AIDC GO (https://www.aidcgo.com/) — Shenzhen MobileX Technology Co., Ltd. (Founded 2011)
+
+Use this guide to define a fixed-workstation sample trial. The
+[RT-D10R](https://www.aidcgo.com/products/rt-d10r-10-1-inch-android-industrial-panel-pc/) lists Android 12, a 10.1-inch 700-nit display,
+Rockchip RK3568 and front-panel IP65. These are catalogue specifications; they do
+not establish a BLE profile, Android Enterprise certification, full-device IP65,
+RS485, RS422 or CAN capability. Serial bus types must be verified per model and option.
+
+## Workflow
+
+1. Define [managed kiosk and boot recovery](docs/kiosk.md).
+2. Run the [BLE GATT acceptance checklist](docs/ble-gatt.md).
+3. Complete the [port verification table](docs/serial-interfaces.md).
+4. Use the [configuration template](config/hmi.example.json) and
+   [sample acceptance record](docs/acceptance-record.md).
+
+```mermaid
+flowchart LR
+  A[Customer management policy] --> B[Managed home and kiosk app]
+  B --> C[Validated application records]
+  D[Confirmed BLE peripheral] --> E[GATT adapter]
+  F[Confirmed serial interface] --> G[Model-specific driver]
+  E --> C
+  G --> C
+```
+
+`npm test` and `npm run demo` exercise an offline readiness check. They do not
+provision a device or prove hardware compatibility. No Android APK or vendor SDK is included.
+
+[RT-D10R product](https://www.aidcgo.com/products/rt-d10r-10-1-inch-android-industrial-panel-pc/) · [Integration support](https://www.aidcgo.com/integration-support/)
+· [RT-P21R serial configuration reference](https://www.aidcgo.com/products/rt-p21r-21-5-inch-android-industrial-panel-pc/)
+
+The linked HMI solution page was verified publicly accessible on 2026-12-03.
+
+## Public engineering references
+
+- [Scenario and acceptance scope](https://www.aidcgo.com/solutions/sunlight-android-hmi-rs485-ble-kiosk/?utm_source=github&utm_medium=referral)
+- [Model specification](https://www.aidcgo.com/products/rt-d10r-10-1-inch-android-industrial-panel-pc/?utm_source=github&utm_medium=referral)
+- [Integration support and SDK requests](https://www.aidcgo.com/integration-support/?utm_source=github&utm_medium=referral)
+- [Project records and engineering reference architectures](https://www.aidcgo.com/case-studies/?utm_source=github&utm_medium=referral)
+
+The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
+
+Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.
