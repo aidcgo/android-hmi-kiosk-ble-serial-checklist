@@ -34,6 +34,16 @@ provision a device or prove hardware compatibility. No Android APK or vendor SDK
 
 The linked HMI solution page was verified publicly accessible on 2026-12-03.
 
+## RT-D10R enclosure and port reference
+
+[![RT-D10R front reader area, enclosure dimensions and bottom-edge ports](assets/rt-d10r-enclosure-io.webp)](assets/rt-d10r-enclosure-io.svg)
+
+Use the bottom-edge view to identify the two USB groups, RJ45 and Phoenix terminal before matching the sample to its cable list. Confirm terminal assignments from the project documentation. Open the drawing for the vector version.
+
+[RT-D10R product drawings and specifications](https://www.aidcgo.com/products/rt-d10r-10-1-inch-android-industrial-panel-pc/#engineering-drawings-title)
+
+These engineering reference drawings were reconstructed from public product specifications. For machining dimensions and pin assignments, obtain the project-specific drawings.
+
 ## Public engineering references
 
 - [Scenario and acceptance scope](https://www.aidcgo.com/solutions/sunlight-android-hmi-rs485-ble-kiosk/?utm_source=github&utm_medium=referral)
