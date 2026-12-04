@@ -8,6 +8,8 @@ Rockchip RK3568 and front-panel IP65. These are catalogue specifications; they d
 not establish a BLE profile, Android Enterprise certification, full-device IP65,
 RS485, RS422 or CAN capability. Serial bus types must be verified per model and option.
 
+For a fixed kiosk, compare screen size, operating system and interfaces in the [industrial panel PC selection center](https://www.aidcgo.com/products/industrial-panel-pcs/). Use the [six-page Industrial Panel PC Selection Guide (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Industrial-Panel-PC-Selection-Guide-2026.pdf) to plan the enclosure, power and peripheral checks for your sample.
+
 ## Workflow
 
 1. Define [managed kiosk and boot recovery](docs/kiosk.md).
