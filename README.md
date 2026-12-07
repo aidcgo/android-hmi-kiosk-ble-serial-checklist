@@ -56,3 +56,7 @@ These engineering reference drawings were reconstructed from public product spec
 The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
 
 Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.
+
+## Check the station handoff
+
+The [garment conveyor station procedure](https://www.aidcgo.com/solutions/garment-overhead-conveyor-station-hmi/) checks hanger identity and duplicate counts during offline replay. The [non-food-contact lot and weighing station procedure](https://www.aidcgo.com/solutions/meat-processing-lot-traceability-station/) pairs an external scale reading with a lot identifier and checks recovery after a disconnect.
