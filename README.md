@@ -60,3 +60,11 @@ Prepared with AI assistance from the linked public specifications and primary do
 ## Check the station handoff
 
 The [garment conveyor station procedure](https://www.aidcgo.com/solutions/garment-overhead-conveyor-station-hmi/) checks hanger identity and duplicate counts during offline replay. The [non-food-contact lot and weighing station procedure](https://www.aidcgo.com/solutions/meat-processing-lot-traceability-station/) pairs an external scale reading with a lot identifier and checks recovery after a disconnect.
+
+## Deutsch (DACH) · RT-D10R am Montageplatz
+
+Use the RT-D10R sections for an Android workstation trial. Check mounting on the sample and verify version control and order posting in the application.
+
+- [Schaltschranköffnung, Frontdichtung und Kabelweg am Muster prüfen](https://www.aidcgo.com/de/resources/panel-pc-schaltschrankausschnitt-frontdichtung/)
+- [Zwei Versionen einer digitalen Arbeitsanweisung an zwei Stationen testen](https://www.aidcgo.com/de/resources/digitale-arbeitsanweisung-versionswechsel-esop/)
+- [Nach dem Auftragswechsel die erste Buchung im MES abgleichen](https://www.aidcgo.com/de/resources/mes-terminal-auftragswechsel-erstteil-quittung/)
