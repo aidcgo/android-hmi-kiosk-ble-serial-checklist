@@ -68,3 +68,11 @@ Use the RT-D10R sections for an Android workstation trial. Check mounting on the
 - [Schaltschranköffnung, Frontdichtung und Kabelweg am Muster prüfen](https://www.aidcgo.com/de/resources/panel-pc-schaltschrankausschnitt-frontdichtung/)
 - [Zwei Versionen einer digitalen Arbeitsanweisung an zwei Stationen testen](https://www.aidcgo.com/de/resources/digitale-arbeitsanweisung-versionswechsel-esop/)
 - [Nach dem Auftragswechsel die erste Buchung im MES abgleichen](https://www.aidcgo.com/de/resources/mes-terminal-auftragswechsel-erstteil-quittung/)
+
+## Français · Montage et essais d’un poste opérateur partagé
+
+Pour évaluer le RT-D10R sous Android, utilisez le plan de la variante envisagée. Vérifiez ensuite dans l’application les règles de déclaration et les droits de chaque rôle.
+
+- [Tester la découpe, le joint en face avant et le dégagement des connecteurs dans l’armoire](https://www.aidcgo.com/fr/resources/panel-pc-encastrable-ip65-face-avant-decoupe-armoire/)
+- [Dans le MES, rattacher la première pièce au bon ordre malgré une confirmation tardive](https://www.aidcgo.com/fr/resources/terminal-mes-premiere-piece-apres-changement-ordre/)
+- [Retirer une instruction de travail et vérifier les droits de validation sur deux postes après reconnexion](https://www.aidcgo.com/fr/resources/instructions-travail-numeriques-retrait-version-poste/)
